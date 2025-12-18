@@ -1,0 +1,32 @@
+#headding {
+    background-color: antiquewhite;
+    text-align: center;
+    font-size: 25px;
+    height: 60px;
+    padding: 10px;
+}
+.a-hedding {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    font-size: 15px;
+}
+#div-parent {
+    display: flex;
+    justify-content:left;
+}
+.div-child {
+    width: 150px;
+    background-color: rgb(200, 197, 197, 0.5);
+    margin-right: 30px;
+    padding: 10px;
+}
+
+.footer {
+    background-color: rgb(60, 60, 60);
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+}
